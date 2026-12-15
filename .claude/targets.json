@@ -1,0 +1,5 @@
+{
+  "app": "ks-tv-launcher",
+  "targets": ["google-tv"],
+  "agents": ["google-tv-agent"]
+}
